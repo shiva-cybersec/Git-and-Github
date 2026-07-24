@@ -1,24 +1,28 @@
-// 1) To track all kinds of changes that u make in your file you must tell git to do by running this command
-// steps:
-// ctrl + backtick
+// 1) To track all the changes you make in your project, first tell Git to start tracking it.
+// Steps:
+// Ctrl + `
 // git init
 
-// 2) Types of letters on right side of file and their meanings
-        // i)   U => untrack: meaning this file is not being track by git
-        // ii)  M => modified:
-        // iii) A => Added/track:
+// 2) Types of letters on the right side of the file and their meanings
+        // i)   U => Untracked: Git is not tracking this file.
+        // ii)  M => Modified: The tracked file has been changed.
+        // iii) A => Added (Staged): The file is ready to be committed.
 
-// 3) For U => untracked
-        // run: git add singlefilename or .(meaning all files) (U changes to A meaning git is now tracking all the changes user do to this file(s))
+// 3) For U => Untracked
+        // Run: git add filename
+        // or:  git add .
+        // (Git starts tracking the file(s) and U changes to A.)
 
-// 4) For A => Added/track
-        // run: git commit -m "texthere" (meaning save everything that i did to this file so far)
+// 4) For A => Added (Staged)
+        // Run: git commit -m "text here"
+        // (Saves all the staged changes as a snapshot.)
 
-// 5) For M => modified
-        // run: git diff (if u make any changes to this file in future its letter change to M) to see what changes were made run this command
-        // run: git add filename
-        // run: git commit -m "text"
-    
-// 6) On vscode left side select Source Control(earphones like symbol)
-        // inside graph you can see all the changes , added updated everything and who made such changes and when 
-    
+// 5) For M => Modified
+        // (If you change a tracked file again, its letter changes to M.)
+        // Run: git diff                  // See what changes were made.
+        // Run: git add filename          // Stage the changes.
+        // Run: git commit -m "text"      // Save the new changes.
+
+// 6) On the left side of VS Code, click Source Control (branch icon).
+        // There you can see all added, modified, and deleted files,
+        // stage or commit changes, and view your Git activity.
