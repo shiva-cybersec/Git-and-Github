@@ -1,0 +1,24 @@
+// 1) To track all kinds of changes that u make in your file you must tell git to do by running this command
+// steps:
+// ctrl + backtick
+// git init
+
+// 2) Types of letters on right side of file and their meanings
+        // i)   U => untrack: meaning this file is not being track by git
+        // ii)  M => modified:
+        // iii) A => Added/track:
+
+// 3) For U => untracked
+        // run: git add singlefilename or .(meaning all files) (U changes to A meaning git is now tracking all the changes user do to this file(s))
+
+// 4) For A => Added/track
+        // run: git commit -m "texthere" (meaning save everything that i did to this file so far)
+
+// 5) For M => modified
+        // run: git diff (if u make any changes to this file in future its letter change to M) to see what changes were made run this command
+        // run: git add filename
+        // run: git commit -m "text"
+    
+// 6) On vscode left side select Source Control(earphones like symbol)
+        // inside graph you can see all the changes , added updated everything and who made such changes and when 
+    

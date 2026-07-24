@@ -1,0 +1,18 @@
+// Basics of Git:
+// Git also known as version control software:
+// same project may be using by different people and when they login they must enter their own gmail and username and this git tracks their info who had made what changes.
+// git also tracks our code and helps us to switch between our better version of our codes incase we find the new version contains bug during such situation we can switch back to previous stable version using git
+
+// Step 1: Download and install
+//         https://git-scm.com/install/windows
+
+// Step 2: Verify
+//         i)  Open terminal
+//         ii) git --version
+
+// Step 3: Tell git about yourself (first login and Verify)
+//         i)  git config --global user.name "Shiva Pradhan"
+//         ii) git config --global user.email "shiva@test.com"
+//
+//         i)  git config --global user.name
+//         ii) git config --gloabl user.email
