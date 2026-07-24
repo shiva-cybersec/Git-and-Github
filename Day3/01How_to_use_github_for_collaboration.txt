@@ -1,0 +1,125 @@
+// **************** Basics of GitHub ****************
+
+// 1) What is GitHub:
+// GitHub is a platform where multiple developers can work on the same project.
+// It stores our code online and helps developers collaborate with each other.
+//
+// Note:
+// We write our code in VS Code.
+// To send that code from our computer to GitHub, we use the command "git push".
+
+
+// 2) Create a GitHub account.
+
+
+// 3) Go to Profile and select "Repositories".
+
+
+// 4) Create Repository:
+// Repository is a place where we store our project/code on GitHub.
+
+
+// 5) After creating a repository, GitHub gives different options.
+
+
+// 6) If you already have code in VS Code and want to send/push it to GitHub,
+// select:
+// "…or push an existing repository from the command line"
+
+
+// 7) Run these commands in VS Code terminal:
+
+        // git remote add origin https://github.com/shiva-cybersec/lkjl.git
+
+        // This connects your local project with a specific GitHub repository.
+        // We use this because we can have many repositories in Github,
+        // so Git needs to know exactly where to send the code in GitHub.
+
+
+        // git branch -M main
+
+        // Changes the current branch name to "main".
+        // Main is the default branch where our final code is stored.
+
+
+        // git push -u origin main
+
+        // Sends/pushes your code from your computer to GitHub.
+        // After this, your code will appear in your GitHub repository.
+
+
+// 8) First time copying someone else's repository:
+
+        // If a new team member wants to bring an existing project
+        // from GitHub to their computer, they use:
+
+        // git clone https://github.com/shiva-cybersec/cpp-learning.git
+
+        // git clone downloads the complete repository from GitHub
+        // into your computer/VS Code.
+
+        // Note:
+        // We use git clone only once when we first bring the project
+        // into our system.
+        // After that, we use git pull to get new changes.
+
+
+// 9) Use of git push:
+
+        // When you make changes:
+        // git add .
+        // git commit -m "text"
+
+        // These commands only save changes inside your computer.
+        // To send those changes to GitHub, use:
+
+        // git push
+
+
+// 10) When another developer pushes new changes to Github:
+
+        // First check your current commit history:
+            // git log --oneline
+
+        // Then bring their new changes into your computer:
+            // git pull
+
+        // Note:
+        // Do not use git clone again because clone is only for
+        // the first time when you download the repository.
+
+
+// 11) Giving permission to other developers:
+
+        // Open that repository.
+        // Go to Settings.
+        // Select Collaborators.
+        // Click Add people.
+        // Enter their GitHub username or email.
+        // They receive an invitation.
+        // After accepting, they can make changes.
+
+
+// 12) Git Areas:
+
+        // Working Directory:
+        // The main folder inside which u have many subfolder and files where you 
+        // write, update, delete, or add code inside VS Code.
+
+
+        // Staging Area:
+        // A reviewing/packing area where we prepare changes before saving.
+        // Command:
+        // git add . 
+
+
+        // Commit Area:
+        // Final checkpoint where changes get a saved version (snapshot).
+        // Command:
+        // git commit -m "message"
+
+
+        // GitHub:
+        // Online place where we send our committed code.
+        // Command:
+        // git push
