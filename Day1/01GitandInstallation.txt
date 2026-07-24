@@ -1,18 +1,36 @@
-// Basics of Git:
-// Git also known as version control software:
-// same project may be using by different people and when they login they must enter their own gmail and username and this git tracks their info who had made what changes.
-// git also tracks our code and helps us to switch between our better version of our codes incase we find the new version contains bug during such situation we can switch back to previous stable version using git
+// **************** Basics of Git ****************
 
-// Step 1: Download and install
-//         https://git-scm.com/install/windows
+// Git is also known as Version Control Software.
+// It tracks every change made in your project.
+// If multiple people work on the same project, Git keeps track of
+// who made which changes using their username and email.
+// Git also stores different versions (snapshots) of your project.
+// If the latest version contains bugs, you can easily switch back
+// to any previous stable version.
 
-// Step 2: Verify
-//         i)  Open terminal
-//         ii) git --version
+// Step 1: Download and Install Git
+        // Visit: https://git-scm.com/install/windows
+        // Download Git and complete the installation.
 
-// Step 3: Tell git about yourself (first login and Verify)
-//         i)  git config --global user.name "Shiva Pradhan"
-//         ii) git config --global user.email "shiva@test.com"
-//
-//         i)  git config --global user.name
-//         ii) git config --gloabl user.email
+// Step 2: Verify Installation
+        // i)  Open Terminal or Command Prompt.
+        // ii) Run: git --version
+        // If Git is installed correctly, it will display the installed version.
+
+// Step 3: Tell Git About Yourself (First-Time Setup)
+        // i)  git config --global user.name "Shiva Pradhan"
+        //     Sets your username for all Git projects.
+
+        // ii) git config --global user.email "shiva@test.com"
+        //     Sets your email for all Git projects.
+
+        // Note:
+        // Git uses your username and email to identify
+        // who made each commit.
+
+// Step 4: Verify Your Git Configuration
+        // i)  git config --global user.name
+        //     Displays your saved Git username.
+
+        // ii) git config --global user.email
+        //     Displays your saved Git email.
